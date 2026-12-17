@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "362998770503",
+    "project_id": "notes-cloud-a1237",
+    "storage_bucket": "notes-cloud-a1237.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:362998770503:android:6461574fefb14d2e07ba62",
+        "android_client_info": {
+          "package_name": "com.example.notes_cloud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW1VZ0_A9Ue_8lBIJDM1WGTyET_X4YA9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
